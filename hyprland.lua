@@ -34,7 +34,7 @@ hl.config({
     rounding_power = 3,
     shadow = {
       enabled = true,
-      render_power = 8,
+      render_power = 4,
       range = 16,
       color = "rgba(0a0c12ee)",
       color_inactive = "rgba(0a0c12ee)",
